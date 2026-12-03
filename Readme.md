@@ -68,7 +68,7 @@ IF YOU GOT ANY INSTALLATION ISSUES OR QUESTIONS EVEN IF SIMPLE CONTACT [ME](mail
 - **Core**: Python 3.11 (via Chaquopy)
 - **Frontend**: React 18+ & Tailwind CSS
 - **Bridge**: Capacitor JS
-- **Database**: PowerDB (High-performance metadata storage)
+- **Database**: Sqlite3
 
 ---
 
